@@ -15,20 +15,18 @@
 <style>
 :root {
   color-scheme: light;
-  --bg: light-dark(#f3eee6, #121614);
-  --panel: light-dark(#ebe3d6, #1a1f1c);
-  --ink: light-dark(#1c2420, #eeece6);
-  --soft: light-dark(#5f6862, #a9b0aa);
-  --line: light-dark(#dcd1c1, #2c332f);
+  --bg: #f3eee6;
+  --panel: #ebe3d6;
+  --ink: #1c2420;
+  --soft: #5f6862;
+  --line: #dcd1c1;
   --deep: #1d2a24;
   --deep-ink: #efece4;
-  --bronze: light-dark(#97764a, #c4a173);
+  --bronze: #97764a;
   --serif: "Cormorant Garamond", Georgia, serif;
   --sans: "Manrope", system-ui, sans-serif;
   --gutter: max(6vw, 20px);
 }
-:root[data-theme="light"] { color-scheme: light; }
-:root[data-theme="dark"] { color-scheme: light; }
 * { box-sizing: border-box; min-width: 0; }
 html { scroll-padding-top: 80px; scroll-behavior: smooth; }
 body {
@@ -50,7 +48,7 @@ a:focus-visible, button:focus-visible, summary:focus-visible { outline: 2px soli
 .wrap { max-width: 1160px; margin: 0 auto; }
 .band { padding: clamp(64px, 9vw, 128px) var(--gutter); }
 .rotulo { color: var(--bronze); font-size: 14px; font-weight: 600; margin-bottom: 14px; }
-.fill { background: light-dark(#f3e6c8, #3b3222); padding: 1px 6px; border-radius: 4px; font-weight: 600; }
+.fill { background: #f3e6c8; padding: 1px 6px; border-radius: 4px; font-weight: 600; }
 
 header {
   position: sticky;

@@ -1,4 +1,4 @@
-# Landing page: Janaína Sandra Pereira
+# Janaína Sandra Pereira, psicóloga
 
 Página única, estática (HTML, CSS e um pouco de JS), para psicóloga e psicanalista em Divinópolis (MG).
 
@@ -22,3 +22,5 @@ Página única, estática (HTML, CSS e um pouco de JS), para psicóloga e psican
 ## Publicação
 
 Hospedado no GitHub Pages a partir da branch `main`.
+
+Endereço: https://raphaelmuro.github.io/janaina-psicologa/

@@ -9,7 +9,7 @@ Página única, estática (HTML, CSS e um pouco de JS), para psicóloga e psican
 
 ## Pendências
 
-- Número do WhatsApp: constante `numero` no script, formato `55DDDNUMERO`.
+- WhatsApp configurado: constante `numero` no script (553788166259).
 - Horário de atendimento.
 - Duração e frequência das sessões (FAQ).
 
